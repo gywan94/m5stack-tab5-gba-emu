@@ -1,0 +1,2 @@
+# Only pyelftools is optional (for testing ELF output). All other code is stdlib.
+pyelftools>=0.29

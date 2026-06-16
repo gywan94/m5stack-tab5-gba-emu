@@ -1,0 +1,8 @@
+# Standalone gba_tab5 partition table (16 MB flash)
+# gba_tab5 boots from the factory partition. 4 MB to fit the app plus the
+# mGBA core, the embedded GB2312 CJK font and FATFS codepage-936 tables.
+#
+# Name,     Type, SubType, Offset,    Size,    Flags
+nvs,        data, nvs,     0x9000,    0x4000,
+otadata,    data, ota,     0xD000,    0x2000,
+factory,    app,  factory, 0x10000,   0x400000,

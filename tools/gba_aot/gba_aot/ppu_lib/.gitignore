@@ -1,0 +1,12 @@
+# Build artifacts
+build/
+*.o
+*.a
+*.exe
+*.obj
+
+# Windows command-shell phantom from older `cmd /c mkdir`/`rmdir` invocations
+# (only present if the project was ever built with the legacy Makefile
+# before 2026-06-15; new Makefile uses PowerShell and does not create this).
+# Run `cmd /c del NUL` from a regular cmd shell to clean up if present.
+NUL
